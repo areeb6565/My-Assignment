@@ -1,0 +1,95 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+} */
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #f7f5f5;
+  background-color: #fc0e06;
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 800px;
+  background-color: #fc7405;
+  margin: 30px auto;
+  padding: 30px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  font-size: 2.5em;
+  margin-bottom: 5px;
+}
+
+.header .subtitle {
+  font-size: 1.2em;
+  color: #666;
+}
+
+.header .contact {
+  margin-top: 10px;
+  font-size: 0.9em;
+  color: #555;
+}
+
+/* Section titles */
+.section {
+  margin-bottom: 25px;
+}
+
+.section h2 {
+  font-size: 1.6em;
+  color: #222;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+/* Skills, lists */
+.skills ul, .extras ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+/* Experience / Projects */
+.job, .project {
+  margin-bottom: 20px;
+}
+
+.job h3, .project h3 {
+  font-size: 1.3em;
+  color: #333;
+}
+
+.job .date {
+  font-size: 0.9em;
+  color: #888;
+}
+
+.job ul {
+  list-style: square;
+  padding-left: 20px;
+  margin-top: 8px;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+  color: #777;
